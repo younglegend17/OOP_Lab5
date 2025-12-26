@@ -1,0 +1,21 @@
+# ninja log v6
+2	58	7884000101568968	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-mkdir	272a02c001d95fc8
+2	58	7884000101568968	C:/cpp_programs/oop_labs/lab5/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-mkdir	272a02c001d95fc8
+59	20980	7884000310788899	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-download	5ad4fe0c0cc1f4bb
+59	20980	7884000310788899	C:/cpp_programs/oop_labs/lab5/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-download	5ad4fe0c0cc1f4bb
+20981	21100	7884000310848901	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-update	569a69384b985731
+20981	21100	7884000310848901	C:/cpp_programs/oop_labs/lab5/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-update	569a69384b985731
+21100	21153	7884000312518905	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-patch	b746c50f22f38997
+21100	21153	7884000312518905	C:/cpp_programs/oop_labs/lab5/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-patch	b746c50f22f38997
+21153	21206	7884000313048943	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-configure	1c9d87c77e816989
+21153	21206	7884000313048943	C:/cpp_programs/oop_labs/lab5/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-configure	1c9d87c77e816989
+21206	21260	7884000313588962	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-build	c00041538df3d44b
+21206	21260	7884000313588962	C:/cpp_programs/oop_labs/lab5/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-build	c00041538df3d44b
+21261	21319	7884000314178968	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-install	386af178f10ecf79
+21261	21319	7884000314178968	C:/cpp_programs/oop_labs/lab5/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-install	386af178f10ecf79
+21320	21372	7884000314708929	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-test	6cb9ff846734cbf6
+21320	21372	7884000314708929	C:/cpp_programs/oop_labs/lab5/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-test	6cb9ff846734cbf6
+21372	21451	7884000315498958	CMakeFiles/googletest-populate-complete	ed32614dc222fa98
+21372	21451	7884000315498958	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-done	ed32614dc222fa98
+21372	21451	7884000315498958	C:/cpp_programs/oop_labs/lab5/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate-complete	ed32614dc222fa98
+21372	21451	7884000315498958	C:/cpp_programs/oop_labs/lab5/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-done	ed32614dc222fa98

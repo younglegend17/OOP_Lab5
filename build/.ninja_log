@@ -1,0 +1,15 @@
+# ninja log v6
+15	1422	7884000397345276	CMakeFiles/lab_05_exe.dir/main.cpp.obj	700a2bc739179cc6
+8	1579	7884000397265287	CMakeFiles/lab_05_lib.dir/src/MemoryResource6.cpp.obj	81baecc99ac33c43
+1580	1727	7884000412996645	liblab_05_lib.a	fb5a93361429d6d2
+1727	1892	7884000414456629	lab_05_exe.exe	78598f90bbff9521
+13	2347	7884000397315314	_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj	33ecd88e0f074aa3
+20	3090	7884000397385342	_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj	43875c1f0644748f
+18	3785	7884000397365247	CMakeFiles/tests.dir/tests/test.cpp.obj	aa6f889a241dca88
+10	5180	7884000397295306	_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.obj	169ecbe4108583eb
+5	12459	7884000397245263	_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj	e02d711ccba3f968
+12461	12626	7884000521799936	lib/libgtest.a	b9db7345c18fbb06
+12628	12748	7884000523459722	lib/libgtest_main.a	18ca78d5f8bf58ae
+12626	12771	7884000523449830	lib/libgmock.a	257972c15045846b
+12771	12874	7884000524899755	lib/libgmock_main.a	4008db1afd877d72
+12748	13024	7884000524669773	tests.exe	e49e232f2e1e62e2
